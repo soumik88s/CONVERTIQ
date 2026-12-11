@@ -1,0 +1,10 @@
+{
+  "name": "CONVERTIQ",
+  "description": "Convert Anything. Instantly. AI multimodal conversion platform for Image to Text, Voice to Text, and Text to Voice.",
+  "requestFramePermissions": [
+    "microphone"
+  ],
+  "majorCapabilities": [
+    "MAJOR_CAPABILITY_SERVER_SIDE_GEMINI_API"
+  ]
+}
